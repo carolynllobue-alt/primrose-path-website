@@ -174,7 +174,7 @@ export default function PrimrosePathWebsite() {
           loop
           playsInline
           className="absolute inset-0 h-full w-full object-cover opacity-70"
-          poster="/images/Drone Above.JPG"
+          poster="/images/Drone West (2).JPG"
         >
           <source
             src="https://cdn.coverr.co/videos/coverr-aerial-view-of-tropical-coastline-1560678661486/1080p.mp4"
