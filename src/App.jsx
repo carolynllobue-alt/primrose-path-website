@@ -37,7 +37,8 @@ const droneImages = [
   { src: "/images/Drone North.jpg", title: "Aerial View North" },
   { src: "/images/Drone Above.JPG", title: "Aerial View Over Canal" },
   { src: "/images/Drone West.jpg", title: "Drone View West" },
-
+  { src: "/images/Drone East.jpg", title: "Drone View East" },
+  { src: "/images/Drone West (2).jpg", title: "Drone View West From Canal" },
   { src: "/images/Drone South.jpg", title: "Aerial Perspective South" },
   ];
 
