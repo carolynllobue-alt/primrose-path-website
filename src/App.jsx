@@ -118,8 +118,8 @@ const specs = [
 const progress = [
   { phase: "Design + Engineering", status: "Complete" },
   { phase: "Foundation + Masonry", status: "Complete" },
-  { phase: "Framing + Trusses", status: "Ongoing" },
-  { phase: "Windows + Exterior Dry-In", status: "Upcoming" },
+  { phase: "Framing + Trusses", status: "Complete" },
+  { phase: "Windows + Exterior Dry-In", status: "Ongoing" },
   { phase: "Interior Finishes", status: "Coming Next" },
 ];
 
